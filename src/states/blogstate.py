@@ -6,7 +6,7 @@ class Blog(BaseModel):
     title: str = Field(description = "The title of the blog post ")
     content:str = Field(description = "The main content of the blog post ")
     
-class BolgState(TypedDict):
+class BlogState(TypedDict):
     topic:str
     blog:Blog
     current_language:str
